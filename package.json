@@ -28,7 +28,7 @@
     "front-matter": "4.0.2",
     "markdownlint-cli2": "0.25.0",
     "npm-run-all2": "9.1.0",
-    "oxlint": "1.98.0",
+    "oxlint": "1.99.0",
     "prettier": "3.10.3",
     "satori": "0.67.1",
     "sharp": "0.35.6",
